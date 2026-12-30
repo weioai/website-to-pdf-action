@@ -15,6 +15,8 @@ The renderer refuses loopback, private-network, link-local, multicast, and non-H
 
 This is intentionally a small, manual workflow: one page per run, A4 output, and GitHub's own Actions limits and retention rules apply. Cookie banners, login walls, and age gates are not clicked or bypassed. Dynamic pages may render differently over time.
 
+The page can only load files from the host name you enter. Images, styles and fonts from any other host (a CDN, for example) are blocked, so a page that needs them comes out incomplete. If a site redirects to another host name, such as `www`, enter the final address: the address checks above cover only the address you enter, not one it redirects to.
+
 ## Development
 
 ```sh
